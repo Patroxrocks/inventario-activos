@@ -1,0 +1,37 @@
+/* Ajustes propios sobre Bootstrap */
+
+.buscador {
+  max-width: 20rem;
+}
+
+.imagen-galeria {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+/* Con bordes colapsados, el contenido asoma por detrás de la columna fija. */
+.tabla-activos {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.tabla-activos th {
+  white-space: nowrap;
+}
+
+.tabla-activos .col-descripcion {
+  min-width: 16rem;
+}
+
+.tabla-activos .col-codigo,
+.tabla-activos .col-fechaParchado {
+  white-space: nowrap;
+}
+
+/* Las acciones quedan visibles aunque la tabla se desplace en horizontal. */
+.tabla-activos th:last-child,
+.tabla-activos td:last-child {
+  position: sticky;
+  right: 0;
+  border-left: 1px solid var(--bs-border-color);
+}
